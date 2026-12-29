@@ -157,12 +157,12 @@ Pipeline for Second-Life Applications. Master thesis, [University], Darmstadt.
 
 ## License
 
-[Choose a license, for example MIT, and add a LICENSE file.]
+Fraunhofer LBF
 
 ## Acknowledgements
 
-Fraunhofer LBF, supervisor Savan Dihora. [Add any other acknowledgements.]
+Fraunhofer LBF, supervisor Savan Dihora. 
 
 ## Contact
 
-Ashish Balda — [email address]
+Ashish Balda — ashishbalda@gmail.com
